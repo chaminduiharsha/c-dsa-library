@@ -50,7 +50,7 @@ This repository contains hand-written implementations of common data structures 
 
 ### Sorting & Searching
 - [x] Bubble Sort
-- [x] Selection Sort
+- [] Selection Sort
 - [ ] Insertion Sort
 - [ ] Merge Sort
 - [ ] Quick Sort
