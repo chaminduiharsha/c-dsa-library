@@ -27,14 +27,11 @@ This repository contains hand-written implementations of common data structures 
 - [ ] Doubly Circular Linked List
 
 ### Stack
-- [ ] Array-based Stack
-- [ ] Linked List-based Stack
+- [x] Linked List-based Stack
 
 ### Queue
-- [ ] Linear Queue
-- [ ] Circular Queue
-- [ ] Priority Queue
-- [ ] Deque (Double-Ended Queue)
+- [x] Linear Queue
+- [x] Deque (Double-Ended Queue)
 
 ### Trees
 - [ ] Binary Tree
